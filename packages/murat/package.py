@@ -48,6 +48,10 @@ class Murat(CMakePackage):
 #    depends_on("postgresql", when="+postgresql")
 #    depends_on("opencv"    , when="+opencv")
 
+    depends_on("c", type="build")
+    depends_on("cxx", type="build")
+    depends_on("fortran", type="build")
+
     depends_on("cetmodules", type="build")
     depends_on("offline")
     depends_on("stntuple")

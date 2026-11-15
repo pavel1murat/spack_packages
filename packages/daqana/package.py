@@ -45,6 +45,10 @@ class Daqana(CMakePackage):
     depends_on("stntuple")
     depends_on("tomlplusplus")
 
+    depends_on("c", type="build")
+    depends_on("cxx", type="build")
+    depends_on("fortran", type="build")
+
     def cmake_args(self):
         args = [
             self.define_from_variant("CMAKE_CXX_STANDARD", "cxxstd"),

@@ -40,6 +40,10 @@ class Tomlplusplus(CMakePackage):
         description="Use the specified C++ standard when building.",
     )
 
+    depends_on("c", type="build")
+    depends_on("cxx", type="build")
+    depends_on("fortran", type="build")
+
 #    depends_on("cetmodules", type="build")
 #    depends_on("Offline")
 #    depends_on("Stntuple")
